@@ -211,7 +211,7 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--pink-deep); outli
 
 /* Short Double Entendres */
 .cover--de { aspect-ratio: auto; background: var(--navy); }
-.cover--de img { position: static; display: block; width: 100%; height: auto; }
+.cover--de img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .de { background: var(--navy); color: var(--cream); padding: clamp(56px, 8vw, 104px) 0 clamp(40px, 6vw, 64px); }
 .de .eyebrow { color: var(--gold); }
 .de__intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(24px, 5vw, 64px); margin-bottom: clamp(36px, 5vw, 60px); }
@@ -256,7 +256,30 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--pink-deep); outli
   .deshelf { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .top nav a, .mark { white-space: nowrap; }
+.top { position: relative; z-index: 20; }
+.top nav { align-self: stretch; align-items: center; }
+.menu { position: relative; display: flex; align-items: center; align-self: stretch; }
+.menu__top { display: inline-flex; align-items: center; gap: 7px; }
+.menu__top::after { content: ""; width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .2s; }
+.menu__top[aria-expanded="true"] { opacity: 1; color: var(--pink); }
+.menu__top[aria-expanded="true"]::after { transform: translateY(1px) rotate(-135deg); }
+.top nav .menu__panel { position: absolute; top: 100%; left: -20px; width: 300px; max-height: calc(100vh - 80px); overflow-y: auto; padding: 10px 0 12px; background: var(--paper); color: var(--ink); text-transform: none; letter-spacing: 0; box-shadow: 0 24px 48px -16px rgba(0,0,0,.55); border-top: 3px solid var(--pink); }
+.top nav .menu--math .menu__panel { left: auto; right: -20px; width: 540px; border-top-color: var(--gold); }
+.top nav .menu--de .menu__panel { left: auto; right: -20px; width: 320px; border-top-color: var(--red); }
+.top nav .menu__panel ul { list-style: none; margin: 0; padding: 0; }
+.top nav .menu--math .menu__panel ul { columns: 2; column-gap: 0; }
+.top nav .menu__panel li { break-inside: avoid; }
+.top nav .menu__panel a { display: block; padding: 8px 20px; opacity: 1; font: 400 16px/1.3 var(--serif); white-space: normal; }
+.top nav .menu__panel a:hover, .top nav .menu__panel a:focus-visible { background: var(--cream); color: var(--pink-deep); }
+.top nav .menu__panel a.menu__all { margin-bottom: 6px; padding-top: 10px; padding-bottom: 12px; border-bottom: 1px solid rgba(17,17,17,.12); font: 600 12px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--pink-deep); }
+@media (max-width: 1100px) {
+  .menu { position: static; }
+  .top nav .menu__panel, .top nav .menu--math .menu__panel, .top nav .menu--de .menu__panel { left: auto; right: var(--gutter); width: min(540px, calc(100vw - 2 * var(--gutter))); }
+}
 @media (max-width: 760px) {
+  .menu { position: static; }
+  .top nav .menu__panel, .top nav .menu--math .menu__panel, .top nav .menu--de .menu__panel { left: 0; right: 0; width: auto; max-height: calc(100vh - 64px); }
+  .top nav .menu--math .menu__panel ul { columns: 1; }
   .top nav { gap: 16px; font-size: 12px; }
   .top nav .nav-long { display: none; }
 }
@@ -264,10 +287,15 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--pink-deep); outli
   .top nav a.hide-xs { display: none; }
   .top nav { gap: 10px; font-size: 11px; letter-spacing: .06em; }
   .top nav .nav-long { display: none; }
-  .mark { font-size: 18px; }
+  .mark { font-size: 17px; }
+  .top nav { gap: 9px; }
+  .menu__top { gap: 4px; }
+  .menu__top::after { width: 5px; height: 5px; }
 }
-@media (max-width: 374px) {
-  .top .wrap { flex-wrap: wrap; justify-content: center; row-gap: 6px; padding-top: 10px; padding-bottom: 10px; }
+@media (max-width: 389px) {
+  .top .wrap { flex-wrap: wrap; justify-content: center; row-gap: 0; padding-top: 10px; }
+  .top nav { min-height: 40px; }
+  .top nav .menu__panel, .top nav .menu--math .menu__panel, .top nav .menu--de .menu__panel { max-height: calc(100vh - 90px); }
 }
 @media (max-width: 420px) {
   .top nav a.hide-xs { display: none; }
