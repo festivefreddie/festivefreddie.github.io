@@ -300,3 +300,20 @@ a:focus-visible, .btn:focus-visible { outline: 2px solid var(--pink-deep); outli
 @media (max-width: 420px) {
   .top nav a.hide-xs { display: none; }
 }
+
+/* The museum, across the top of the landing page */
+.door--museum { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: clamp(20px, 4vw, 56px); border: 1px solid rgba(217,140,158,.45); color: var(--paper); }
+.door--museum > div { flex: 1; }
+.door--museum .eyebrow { color: var(--pink); }
+.doors .door--museum .door__title { font-size: clamp(34px, 4.6vw, 60px); }
+.door--museum .door__where { margin: 18px 0 20px; }
+.door--museum .door__btn { background: var(--pink); color: var(--ink); }
+.door--museum img { width: 46%; height: auto; flex: none; }
+@media (max-width: 760px) { .door--museum { flex-direction: column-reverse; align-items: stretch; } .door--museum img { width: 100%; } }
+/* Room for the museum in the menu on small screens */
+@media (max-width: 900px) { .top nav a.hide-xs { display: none; } }
+@media (max-width: 520px) {
+  .top .wrap { flex-wrap: wrap; justify-content: center; row-gap: 0; padding-top: 10px; }
+  .top nav { min-height: 40px; }
+  .top nav .menu__panel, .top nav .menu--math .menu__panel, .top nav .menu--de .menu__panel { max-height: calc(100vh - 90px); }
+}

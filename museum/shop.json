@@ -1,0 +1,528 @@
+[
+ {
+  "id": "picture-books",
+  "name": "Picture Books",
+  "books": [
+   {
+    "id": "the-last-bachelor",
+    "title": "The Last Bachelor",
+    "sub": "",
+    "hook": "A man does not forget an umbrella in the rain.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Buy on Lulu",
+      "https://www.lulu.com/shop/freddie-stein/the-last-bachelor/paperback/product-zmqp2e2.html"
+     ]
+    ]
+   },
+   {
+    "id": "just-before-just-after",
+    "title": "Just Before, Just After",
+    "sub": "",
+    "hook": "The middle is not in this book.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Buy on Lulu",
+      "https://www.lulu.com/shop/freddie-stein/just-before-just-after/paperback/product-p6zpre7.html"
+     ]
+    ]
+   },
+   {
+    "id": "the-weight-of-love",
+    "title": "The Weight of Love",
+    "sub": "",
+    "hook": "You can tell how long a man has been gone by the sofa.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Buy on Lulu",
+      "https://www.lulu.com/shop/freddie-stein/the-weight-of-love/paperback/product-nvypk5v.html"
+     ]
+    ]
+   },
+   {
+    "id": "move-over",
+    "title": "Move Over",
+    "sub": "",
+    "hook": "The bed had been bought for two.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Buy on Lulu",
+      "https://www.lulu.com/shop/freddie-stein/move-over/paperback/product-84g2vqn.html"
+     ]
+    ]
+   },
+   {
+    "id": "soft-shoe",
+    "title": "Soft Shoe",
+    "sub": "",
+    "hook": "He could lift the back end of a truck. The ribbon took him three tries.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Buy on Lulu",
+      "https://www.lulu.com/shop/freddie-stein/soft-shoe/paperback/product-657g44r.html"
+     ]
+    ]
+   },
+   {
+    "id": "please-do-not-touch",
+    "title": "Please Do Not Touch",
+    "sub": "",
+    "hook": "After closing, the collection makes its own rules.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Buy on Lulu",
+      "https://www.lulu.com/shop/freddie-stein/please-do-not-touch/paperback/product-m297d9e.html"
+     ]
+    ]
+   },
+   {
+    "id": "one-night-at-the-peony",
+    "title": "One Night at the Peony",
+    "sub": "",
+    "hook": "Nineteen rooms, one elevator, and one rule.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Buy on Lulu",
+      "https://www.lulu.com/shop/freddie-stein/one-night-at-the-peony/hardcover/product-2myz2y7.html"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "math",
+  "name": "Math for Men Who Like Men",
+  "books": [
+   {
+    "id": "the-joy-of-sets",
+    "title": "The Joy of Sets",
+    "sub": "Discrete Math for Men Who Like Men",
+    "hook": "Marco invited Theo twice. That does not produce two Theos. It produces one Theo who has been told twice.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HS24J9QF"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HS4ZYTDQ"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HT7HCYV8"
+     ]
+    ]
+   },
+   {
+    "id": "tails-of-the-city",
+    "title": "Tails of the City",
+    "sub": "Statistics for Men Who Like Men",
+    "hook": "Nobody in the city is 5′11″. Everybody is six feet.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HS8TDWFV"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HSBL6FYL"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HT7DCV6L"
+     ]
+    ]
+   },
+   {
+    "id": "basis-instinct",
+    "title": "Basis Instinct",
+    "sub": "Linear Algebra for Men Who Like Men",
+    "hook": "Dev is moving in with Ray. He has made a spreadsheet.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HSSTD7K6"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HSSQP79W"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HT81TWFR"
+     ]
+    ]
+   },
+   {
+    "id": "hard-limits",
+    "title": "Hard Limits",
+    "sub": "Calculus for Men Who Like Men",
+    "hook": "A proposal is a single point. A wedding is a process.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HC4744LJ"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HT2K1J4V"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HT94YH48"
+     ]
+    ]
+   },
+   {
+    "id": "hidden-layers",
+    "title": "Hidden Layers",
+    "sub": "Machine Learning for Men Who Like Men",
+    "hook": "Kofi wants to hold a singles night. Ray has one condition. No screens.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0H7B4L94K"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HTBJKDQ9"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HX43GH4G"
+     ]
+    ]
+   },
+   {
+    "id": "every-hole-counts",
+    "title": "Every Hole Counts",
+    "sub": "Topology for Men Who Like Men",
+    "hook": "How many holes does a straw have? Two, says Marco. One, says Theo. None, says Owen.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HLY77HBN"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HT96MQPF"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HX3NX8G4"
+     ]
+    ]
+   },
+   {
+    "id": "group-activities",
+    "title": "Group Activities",
+    "sub": "Abstract Algebra for Men Who Like Men",
+    "hook": "The sheet beside the door said GROUP ACTIVITIES. Marco read the heading twice.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HV33QFX6"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HY5RXKHJ"
+     ]
+    ]
+   },
+   {
+    "id": "edge-play",
+    "title": "Edge Play",
+    "sub": "Graph Theory for Men Who Like Men",
+    "hook": "Somebody has hung mistletoe over the door, three weeks before Thanksgiving.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HV2T1KYN"
+     ]
+    ]
+   },
+   {
+    "id": "just-a-phase",
+    "title": "Just a Phase",
+    "sub": "Time Series for Men Who Like Men",
+    "hook": "A man with a boat once told Marco that he was just a phase. Marco is about to learn what a phase is.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HV2VTGTG"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HY5Y8FCQ"
+     ]
+    ]
+   },
+   {
+    "id": "redeeming-features",
+    "title": "Redeeming Features",
+    "sub": "Feature Selection for Men Who Like Men",
+    "hook": "The sign-up card has forty questions on it. Ray will allow one index card, one side.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HV7Y9X7S"
+     ]
+    ]
+   },
+   {
+    "id": "feasible-positions",
+    "title": "Feasible Positions",
+    "sub": "Optimization for Men Who Like Men",
+    "hook": "Twelve men. Six bedrooms. Seven nights at the shore.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HY618BM7"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HV42X93X"
+     ]
+    ]
+   },
+   {
+    "id": "prime-cuts",
+    "title": "Prime Cuts",
+    "sub": "Number Theory for Men Who Like Men",
+    "hook": "The bar is forty-seven years old, which is prime.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HV2VC1GP"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HV2X7FKS"
+     ]
+    ]
+   },
+   {
+    "id": "public-keys-private-parts",
+    "title": "Public Keys, Private Parts",
+    "sub": "Cryptography for Men Who Like Men",
+    "hook": "A postcard is the least private thing a person can send.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HVYBY3D3"
+     ]
+    ]
+   },
+   {
+    "id": "bounded-above",
+    "title": "Bounded Above",
+    "sub": "Real Analysis for Men Who Like Men",
+    "hook": "Isaac has slid a coaster down the bar. It says: Says who?",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HVY67KVX"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HX2VYJB6"
+     ]
+    ]
+   },
+   {
+    "id": "strictly-dominant",
+    "title": "Strictly Dominant",
+    "sub": "Game Theory for Men Who Like Men",
+    "hook": "Liam and Ellis have had their first argument. Neither of them will text first.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HX34D1J3"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HW1HLCM4"
+     ]
+    ]
+   },
+   {
+    "id": "pillow-talk",
+    "title": "Pillow Talk",
+    "sub": "Natural Language Processing for Men Who Like Men",
+    "hook": "Marco’s wedding vows run to eleven pages. Nate’s run to one word.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Kindle on Amazon",
+      "https://www.amazon.com/dp/B0HX2JH9L3"
+     ],
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HW79CQ2G"
+     ]
+    ]
+   },
+   {
+    "id": "finding-the-right-angle",
+    "title": "Finding the Right Angle",
+    "sub": "Geometry for Men Who Like Men",
+    "hook": "Marco has rented the old Roundhouse for the wedding. “It is not round,” said Dev.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Paperback on Amazon",
+      "https://www.amazon.com/dp/B0HX4FRS46"
+     ],
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HW15QCHD"
+     ]
+    ]
+   },
+   {
+    "id": "sine-language",
+    "title": "Sine Language",
+    "sub": "Trigonometry for Men Who Like Men",
+    "hook": "On Tuesdays, Isaac, who is deaf, teaches a bar full of hearing men to sign. The first coaster said: Lesson one. Voices off.",
+    "w": 512,
+    "h": 640,
+    "buy": [
+     [
+      "Hardcover on Amazon",
+      "https://www.amazon.com/dp/B0HVZZKT6D"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "double-entendres",
+  "name": "Short Double Entendres",
+  "books": [
+   {
+    "id": "ten-bears-in-a-bed",
+    "title": "Ten Bears in a Bed",
+    "sub": "A Counting Book for Grown-Ups",
+    "hook": "Ten in the bed. One small complaint.",
+    "w": 512,
+    "h": 512,
+    "buy": [
+     [
+      "Pre-order at Barnes & Noble",
+      "https://www.barnesandnoble.com/w/ten-bears-in-a-bed-freddie-stein/1152415721"
+     ],
+     [
+      "Pre-order at Bookshop.org",
+      "https://bookshop.org/p/books/ten-bears-in-a-bed/dd5d2e6b6d3d770e"
+     ]
+    ],
+    "out": "2027-01-15"
+   },
+   {
+    "id": "mother-goose-was-a-queen",
+    "title": "Mother Goose Was a Queen",
+    "sub": "Nursery Rhymes for Grown-Ups",
+    "hook": "Every Thursday at nine, Mother Goose takes the stage.",
+    "w": 512,
+    "h": 512,
+    "buy": [
+     [
+      "Pre-order at Barnes & Noble",
+      "https://www.barnesandnoble.com/w/mother-goose-was-a-queen-freddie-stein/1152415722"
+     ],
+     [
+      "Pre-order at Bookshop.org",
+      "https://bookshop.org/p/books/mother-goose-was-a-queen-nursery-rhymes-for-grown-ups/ae36adee25323871"
+     ]
+    ],
+    "out": "2027-01-15"
+   },
+   {
+    "id": "find-the-top",
+    "title": "Find the Top",
+    "sub": "A Search-and-Find for Grown-Ups",
+    "hook": "One man is the Top. Can you find him?",
+    "w": 512,
+    "h": 396,
+    "buy": [],
+    "out": "2027-01-15"
+   },
+   {
+    "id": "bottomless",
+    "title": "Bottomless",
+    "sub": "A Never-Ending Brunch for Grown-Ups",
+    "hook": "It always starts with brunch. It never really ends.",
+    "w": 512,
+    "h": 512,
+    "buy": [],
+    "out": "2027-01-15"
+   },
+   {
+    "id": "lights-out-group-chat",
+    "title": "Lights Out, Group Chat",
+    "sub": "A Bedtime Book for Grown-Ups",
+    "hook": "Oliver is going to bed early. The group chat is not.",
+    "w": 512,
+    "h": 512,
+    "buy": [],
+    "out": "2027-01-15"
+   },
+   {
+    "id": "my-first-book-of-shapes",
+    "title": "My First Book of Shapes",
+    "sub": "For Men Who Like Men",
+    "hook": "This is a circle. It is also your friend group.",
+    "w": 512,
+    "h": 512,
+    "buy": [],
+    "out": "2027-01-15"
+   }
+  ]
+ }
+]

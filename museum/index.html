@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freddie Stein Museum</title>
+<meta name="description" content="Walk through the drawings of Freddie Stein. Large men, soft things. For grown-ups.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Freddie Stein Museum">
+<meta property="og:description" content="Walk through the drawings of Freddie Stein. Large men, soft things. For grown-ups.">
+<meta property="og:image" content="https://festivefreddie.github.io/museum/front.jpg">
+<meta property="og:url" content="https://festivefreddie.github.io/museum/">
+<link rel="canonical" href="https://festivefreddie.github.io/museum/">
+<meta name="visits" content="freddiestein">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-style='italic' text-anchor='middle' fill='%23D98C9E'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Work+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="mark" href="#lobby">Freddie Stein <span>Museum</span></a>
+  <nav aria-label="Main"><a href="#lobby">Lobby</a><a href="#plan">Plan</a><a href="#wall">The wall</a><a href="#shop">Shop</a></nav>
+</header>
+<main>
+  <section id="walk" hidden>
+    <canvas id="view" aria-label="3D view of the museum"></canvas>
+    <div id="veil"></div>
+    <p id="hint" role="status"></p>
+    <div id="hud">
+      <div><p id="where"></p><h1 id="title">Freddie Stein Museum</h1><p id="line">Opening the doors.</p></div>
+      <div id="tools"></div>
+    </div>
+  </section>
+  <section id="page" hidden></section>
+</main>
+<dialog id="box" aria-label="Drawing">
+  <button id="shut" type="button">Close</button>
+  <img id="big" alt="">
+  <div class="cap"><button id="back" type="button">Previous</button><p><b id="name"></b><a id="from" href="#lobby"></a></p><button id="on" type="button">Next</button></div>
+</dialog>
+<dialog id="book" aria-labelledby="bookname">
+  <img id="bookpic" alt="">
+  <div><h2 id="bookname"></h2><p id="booksub"></p><p id="bookhook"></p><p id="booksoon"></p><div id="buy"></div><button id="bookshut" type="button">Back to the shop</button></div>
+</dialog>
+<dialog id="gate" aria-labelledby="gatename">
+  <div><p class="gatemark">Freddie Stein Museum</p><h1 id="gatename">For grown-ups.</h1><p id="gatesay" role="status">Drawings of large men in very little.</p>
+  <div class="gateset"><button id="yes" class="btn main" type="button">I’m 18 or older</button><button id="no" type="button">Not today</button></div></div>
+</dialog>
+<noscript>This museum needs JavaScript to open its doors.</noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>

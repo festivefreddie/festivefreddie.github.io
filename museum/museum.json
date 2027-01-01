@@ -1,0 +1,2850 @@
+{
+"cols": 20,
+"rows": 15,
+"floors": [
+{
+"id": "at-home",
+"name": "At Home",
+"style": "home",
+"line": "Two men, one address, and a neighbor with a broom.",
+"rooms": [
+{
+"id": "the-neighbors-complained",
+"name": "The Neighbors Complained",
+"line": "The couple upstairs, and the man downstairs who hears all of it."
+},
+{
+"id": "the-bear-necessities",
+"name": "The Bear Necessities",
+"line": "Household machines for the larger gentleman."
+},
+{
+"id": "three-is-company",
+"name": "Three Is Company",
+"line": "The bed fits three if everybody cooperates."
+},
+{
+"id": "batteries-included",
+"name": "Batteries Included",
+"line": "Chores, interrupted."
+},
+{
+"id": "under-pressure",
+"name": "Under Pressure",
+"line": "Buttons, seams and zippers doing their best."
+}
+]
+},
+{
+"id": "heavy-and-light",
+"name": "Heavyweights",
+"style": "light",
+"line": "What a big man weighs depends on the room.",
+"rooms": [
+{
+"id": "unbearable-lightness",
+"name": "Unbearable Lightness",
+"line": "Big men, off the ground."
+},
+{
+"id": "the-softer-side-of-heavy",
+"name": "The Softer Side of Heavy",
+"line": "One pink thing in a hard place."
+},
+{
+"id": "the-maintenance-crew",
+"name": "The Maintenance Crew",
+"line": "A very large man, and the small men who look after him."
+},
+{
+"id": "the-great-outdoors",
+"name": "The Great Outdoors",
+"line": "Men the size of mountains, tidying up."
+}
+]
+},
+{
+"id": "old-masters",
+"name": "Old Masters",
+"style": "masters",
+"line": "History, refitted in a larger size.",
+"rooms": [
+{
+"id": "bearoque",
+"name": "Bearoque",
+"line": "Candlelight, velvet and very good lunches."
+},
+{
+"id": "seven-deadly-sins",
+"name": "Seven Deadly Sins",
+"line": "All seven, comfortably seated."
+},
+{
+"id": "museum-of-masculinity",
+"name": "Museum of Masculinity",
+"line": "Marble, with a soft spot."
+},
+{
+"id": "men-of-the-cloth",
+"name": "Men of the Cloth",
+"line": "It is mostly about the cloth."
+},
+{
+"id": "the-wrong-century",
+"name": "The Wrong Century",
+"line": "Everyone dressed correctly, up to a point."
+}
+]
+},
+{
+"id": "silk",
+"name": "Silk and Lace",
+"style": "silk",
+"line": "The fabric does half of the talking.",
+"rooms": [
+{
+"id": "rose-silk",
+"name": "Silk",
+"line": "One fabric, many ways to wear it."
+},
+{
+"id": "silk-again",
+"name": "Silk, Again",
+"line": "Suspenders, stockings and a pink popsicle."
+},
+{
+"id": "lace-light",
+"name": "Lace Light",
+"line": "Sun through a lace curtain, landing where it likes."
+}
+]
+},
+{
+"id": "the-workshop",
+"name": "The Workshop",
+"style": "workshop",
+"line": "Trades, tools and forearms.",
+"rooms": [
+{
+"id": "occupational-therapy",
+"name": "Occupational Therapy",
+"line": "Men who take their work personally."
+},
+{
+"id": "department-of-corrections",
+"name": "Department of Corrections",
+"line": "Cake, flowers and knitting."
+},
+{
+"id": "boots-and-ballet",
+"name": "Boots and Ballet",
+"line": "One pose, drawn every way there is."
+},
+{
+"id": "the-anatomy-of-desire",
+"name": "The Anatomy of Desire",
+"line": "Where the pink is kept."
+},
+{
+"id": "the-male-gaze",
+"name": "The Male Gaze",
+"line": "Seen in armor, a mirror, a puddle and a spoon."
+},
+{
+"id": "studies",
+"name": "Studies",
+"line": "Other materials, same subject."
+}
+]
+},
+{
+"id": "after-dark",
+"name": "Last Call",
+"style": "night",
+"line": "Low light. Please keep your voice down.",
+"rooms": [
+{
+"id": "after-hours",
+"name": "After Hours",
+"line": "The shift is over. The suspenders stay on."
+},
+{
+"id": "pretty-big-men",
+"name": "Pretty Big Men",
+"line": "Pretty, and big."
+},
+{
+"id": "in-flagrante",
+"name": "In Flagrante",
+"line": "The evidence, and the headboard."
+}
+]
+}
+],
+"works": [
+{
+"id": "the-neighbors-complained-the-first-complaint",
+"room": "the-neighbors-complained",
+"title": "The First Complaint",
+"w": 960,
+"h": 1200,
+"pink": 0.0005,
+"light": 0.391
+},
+{
+"id": "the-neighbors-complained-the-gallery-wall",
+"room": "the-neighbors-complained",
+"title": "The Gallery Wall",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.42
+},
+{
+"id": "the-neighbors-complained-the-scratch",
+"room": "the-neighbors-complained",
+"title": "The Scratch",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.39
+},
+{
+"id": "the-neighbors-complained-the-lamp",
+"room": "the-neighbors-complained",
+"title": "The Lamp",
+"w": 960,
+"h": 1200,
+"pink": 0.008,
+"light": 0.41
+},
+{
+"id": "the-neighbors-complained-the-record",
+"room": "the-neighbors-complained",
+"title": "The Record",
+"w": 960,
+"h": 1200,
+"pink": 0.0079,
+"light": 0.415
+},
+{
+"id": "the-neighbors-complained-the-plaster",
+"room": "the-neighbors-complained",
+"title": "The Plaster",
+"w": 960,
+"h": 1200,
+"pink": 0.003,
+"light": 0.497
+},
+{
+"id": "the-neighbors-complained-the-doorbell",
+"room": "the-neighbors-complained",
+"title": "The Doorbell",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.36
+},
+{
+"id": "the-neighbors-complained-the-reinforcements",
+"room": "the-neighbors-complained",
+"title": "The Reinforcements",
+"w": 960,
+"h": 1200,
+"pink": 0.001,
+"light": 0.421
+},
+{
+"id": "the-neighbors-complained-quiet-hours",
+"room": "the-neighbors-complained",
+"title": "Quiet Hours",
+"w": 960,
+"h": 1200,
+"pink": 0.0004,
+"light": 0.296
+},
+{
+"id": "the-bear-necessities-alarm-clock",
+"room": "the-bear-necessities",
+"title": "Alarm Clock",
+"w": 960,
+"h": 1200,
+"pink": 0.04,
+"light": 0.499
+},
+{
+"id": "the-bear-necessities-beard-press",
+"room": "the-bear-necessities",
+"title": "Beard Press",
+"w": 960,
+"h": 1200,
+"pink": 0.0036,
+"light": 0.461
+},
+{
+"id": "the-bear-necessities-body-dryer",
+"room": "the-bear-necessities",
+"title": "Body Dryer",
+"w": 960,
+"h": 1200,
+"pink": 0.0206,
+"light": 0.516
+},
+{
+"id": "the-bear-necessities-cold-storage",
+"room": "the-bear-necessities",
+"title": "Cold Storage",
+"w": 960,
+"h": 1200,
+"pink": 0.0128,
+"light": 0.468
+},
+{
+"id": "the-bear-necessities-duvet-winch",
+"room": "the-bear-necessities",
+"title": "Duvet Winch",
+"w": 960,
+"h": 1200,
+"pink": 0.0027,
+"light": 0.438
+},
+{
+"id": "the-bear-necessities-espresso",
+"room": "the-bear-necessities",
+"title": "Espresso",
+"w": 960,
+"h": 1200,
+"pink": 0.0113,
+"light": 0.426
+},
+{
+"id": "the-bear-necessities-mustache-dryer",
+"room": "the-bear-necessities",
+"title": "Mustache Dryer",
+"w": 960,
+"h": 1200,
+"pink": 0.0089,
+"light": 0.456
+},
+{
+"id": "the-bear-necessities-slipper-warmer",
+"room": "the-bear-necessities",
+"title": "Slipper Warmer",
+"w": 960,
+"h": 1200,
+"pink": 0.0045,
+"light": 0.499
+},
+{
+"id": "the-bear-necessities-steam-iron",
+"room": "the-bear-necessities",
+"title": "Steam Iron",
+"w": 960,
+"h": 1200,
+"pink": 0.0064,
+"light": 0.592
+},
+{
+"id": "the-bear-necessities-toast",
+"room": "the-bear-necessities",
+"title": "Toast",
+"w": 960,
+"h": 1200,
+"pink": 0.0018,
+"light": 0.4
+},
+{
+"id": "three-is-company-the-middle-man",
+"room": "three-is-company",
+"title": "The Middle Man",
+"w": 960,
+"h": 1200,
+"pink": 0.0142,
+"light": 0.385
+},
+{
+"id": "three-is-company-six-feet",
+"room": "three-is-company",
+"title": "Six Feet",
+"w": 960,
+"h": 1200,
+"pink": 0.0016,
+"light": 0.411
+},
+{
+"id": "three-is-company-room-for-one-more",
+"room": "three-is-company",
+"title": "Room for One More",
+"w": 960,
+"h": 1200,
+"pink": 0.034,
+"light": 0.473
+},
+{
+"id": "three-is-company-the-breakfast-order",
+"room": "three-is-company",
+"title": "The Breakfast Order",
+"w": 960,
+"h": 1200,
+"pink": 0.0028,
+"light": 0.394
+},
+{
+"id": "three-is-company-the-triangle",
+"room": "three-is-company",
+"title": "The Triangle",
+"w": 960,
+"h": 1200,
+"pink": 0.0141,
+"light": 0.415
+},
+{
+"id": "three-is-company-the-sandwich",
+"room": "three-is-company",
+"title": "The Sandwich",
+"w": 960,
+"h": 1200,
+"pink": 0.0005,
+"light": 0.438
+},
+{
+"id": "three-is-company-the-third-hand",
+"room": "three-is-company",
+"title": "The Third Hand",
+"w": 960,
+"h": 1200,
+"pink": 0.0051,
+"light": 0.414
+},
+{
+"id": "three-is-company-the-almost-kiss",
+"room": "three-is-company",
+"title": "The Almost Kiss",
+"w": 960,
+"h": 1200,
+"pink": 0.0004,
+"light": 0.37
+},
+{
+"id": "three-is-company-the-reflection",
+"room": "three-is-company",
+"title": "The Reflection",
+"w": 960,
+"h": 1200,
+"pink": 0.004,
+"light": 0.311
+},
+{
+"id": "three-is-company-the-heated-pool",
+"room": "three-is-company",
+"title": "The Heated Pool",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.413
+},
+{
+"id": "three-is-company-the-sauna",
+"room": "three-is-company",
+"title": "The Sauna",
+"w": 960,
+"h": 1200,
+"pink": 0.0131,
+"light": 0.438
+},
+{
+"id": "three-is-company-one-towel",
+"room": "three-is-company",
+"title": "One Towel",
+"w": 960,
+"h": 1200,
+"pink": 0.0087,
+"light": 0.39
+},
+{
+"id": "three-is-company-the-massage",
+"room": "three-is-company",
+"title": "The Massage",
+"w": 960,
+"h": 1200,
+"pink": 0.0161,
+"light": 0.47
+},
+{
+"id": "three-is-company-the-hammock",
+"room": "three-is-company",
+"title": "The Hammock",
+"w": 960,
+"h": 1200,
+"pink": 0.0173,
+"light": 0.445
+},
+{
+"id": "three-is-company-the-blindfold",
+"room": "three-is-company",
+"title": "The Blindfold",
+"w": 960,
+"h": 1200,
+"pink": 0.002,
+"light": 0.381
+},
+{
+"id": "three-is-company-the-agreement",
+"room": "three-is-company",
+"title": "The Agreement",
+"w": 960,
+"h": 1200,
+"pink": 0.0017,
+"light": 0.377
+},
+{
+"id": "three-is-company-the-birthday-boy",
+"room": "three-is-company",
+"title": "The Birthday Boy",
+"w": 960,
+"h": 1200,
+"pink": 0.0091,
+"light": 0.339
+},
+{
+"id": "three-is-company-the-third-toothbrush",
+"room": "three-is-company",
+"title": "The Third Toothbrush",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.44
+},
+{
+"id": "three-is-company-the-permanent-arrangement",
+"room": "three-is-company",
+"title": "The Permanent Arrangement",
+"w": 960,
+"h": 1200,
+"pink": 0.004,
+"light": 0.367
+},
+{
+"id": "batteries-included-fully-charged",
+"room": "batteries-included",
+"title": "Fully Charged",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.295
+},
+{
+"id": "batteries-included-the-housekeeper",
+"room": "batteries-included",
+"title": "The Housekeeper",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.327
+},
+{
+"id": "batteries-included-carry-on",
+"room": "batteries-included",
+"title": "Carry-On",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.315
+},
+{
+"id": "batteries-included-the-collector",
+"room": "batteries-included",
+"title": "The Collector",
+"w": 960,
+"h": 1200,
+"pink": 0.0003,
+"light": 0.234
+},
+{
+"id": "batteries-included-the-dishwasher",
+"room": "batteries-included",
+"title": "The Dishwasher",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.286
+},
+{
+"id": "batteries-included-do-not-disturb",
+"room": "batteries-included",
+"title": "Do Not Disturb",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.341
+},
+{
+"id": "under-pressure-the-last-button",
+"room": "under-pressure",
+"title": "The Last Button",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.454
+},
+{
+"id": "under-pressure-the-wrestler",
+"room": "under-pressure",
+"title": "The Wrestler",
+"w": 960,
+"h": 1200,
+"pink": 0.0198,
+"light": 0.393
+},
+{
+"id": "under-pressure-the-cyclist",
+"room": "under-pressure",
+"title": "The Cyclist",
+"w": 960,
+"h": 1200,
+"pink": 0.0082,
+"light": 0.445
+},
+{
+"id": "under-pressure-the-tailor",
+"room": "under-pressure",
+"title": "The Tailor",
+"w": 960,
+"h": 1200,
+"pink": 0.0004,
+"light": 0.385
+},
+{
+"id": "under-pressure-the-dressing-room",
+"room": "under-pressure",
+"title": "The Dressing Room",
+"w": 960,
+"h": 1200,
+"pink": 0.0264,
+"light": 0.433
+},
+{
+"id": "under-pressure-the-release",
+"room": "under-pressure",
+"title": "The Release",
+"w": 960,
+"h": 1200,
+"pink": 0.0595,
+"light": 0.45
+},
+{
+"id": "unbearable-lightness-the-balloon",
+"room": "unbearable-lightness",
+"title": "The Balloon",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.78
+},
+{
+"id": "unbearable-lightness-the-dead-mans-float",
+"room": "unbearable-lightness",
+"title": "The Dead Man's Float",
+"w": 960,
+"h": 1200,
+"pink": 0.0004,
+"light": 0.155
+},
+{
+"id": "unbearable-lightness-the-dandelion",
+"room": "unbearable-lightness",
+"title": "The Dandelion",
+"w": 960,
+"h": 1200,
+"pink": 0.0004,
+"light": 0.585
+},
+{
+"id": "unbearable-lightness-the-underwater-waltz",
+"room": "unbearable-lightness",
+"title": "The Underwater Waltz",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.352
+},
+{
+"id": "unbearable-lightness-the-soap-bubble",
+"room": "unbearable-lightness",
+"title": "The Soap Bubble",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.491
+},
+{
+"id": "unbearable-lightness-the-parachute",
+"room": "unbearable-lightness",
+"title": "The Parachute",
+"w": 960,
+"h": 1200,
+"pink": 0.0324,
+"light": 0.539
+},
+{
+"id": "unbearable-lightness-the-pool-noodle",
+"room": "unbearable-lightness",
+"title": "The Pool Noodle",
+"w": 960,
+"h": 1200,
+"pink": 0.0005,
+"light": 0.411
+},
+{
+"id": "unbearable-lightness-the-ceiling",
+"room": "unbearable-lightness",
+"title": "The Ceiling",
+"w": 960,
+"h": 1200,
+"pink": 0.0079,
+"light": 0.4
+},
+{
+"id": "unbearable-lightness-the-flamingo",
+"room": "unbearable-lightness",
+"title": "The Flamingo",
+"w": 960,
+"h": 1200,
+"pink": 0.0075,
+"light": 0.555
+},
+{
+"id": "unbearable-lightness-the-ascension",
+"room": "unbearable-lightness",
+"title": "The Ascension",
+"w": 960,
+"h": 1200,
+"pink": 0.0271,
+"light": 0.567
+},
+{
+"id": "unbearable-lightness-the-counterweight",
+"room": "unbearable-lightness",
+"title": "The Counterweight",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.361
+},
+{
+"id": "unbearable-lightness-the-clothesline",
+"room": "unbearable-lightness",
+"title": "The Clothesline",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.635
+},
+{
+"id": "unbearable-lightness-the-water-lily",
+"room": "unbearable-lightness",
+"title": "The Water Lily",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.627
+},
+{
+"id": "unbearable-lightness-the-staircase",
+"room": "unbearable-lightness",
+"title": "The Staircase",
+"w": 960,
+"h": 1200,
+"pink": 0.0071,
+"light": 0.224
+},
+{
+"id": "unbearable-lightness-the-kite",
+"room": "unbearable-lightness",
+"title": "The Kite",
+"w": 960,
+"h": 1200,
+"pink": 0.0009,
+"light": 0.469
+},
+{
+"id": "unbearable-lightness-the-sugar-cube",
+"room": "unbearable-lightness",
+"title": "The Sugar Cube",
+"w": 960,
+"h": 1200,
+"pink": 0.002,
+"light": 0.375
+},
+{
+"id": "unbearable-lightness-the-high-wire",
+"room": "unbearable-lightness",
+"title": "The High Wire",
+"w": 960,
+"h": 1200,
+"pink": 0.0009,
+"light": 0.477
+},
+{
+"id": "unbearable-lightness-the-magnet",
+"room": "unbearable-lightness",
+"title": "The Magnet",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.358
+},
+{
+"id": "unbearable-lightness-the-paper-boat",
+"room": "unbearable-lightness",
+"title": "The Paper Boat",
+"w": 960,
+"h": 1200,
+"pink": 0.0064,
+"light": 0.281
+},
+{
+"id": "unbearable-lightness-the-last-leaf",
+"room": "unbearable-lightness",
+"title": "The Last Leaf",
+"w": 960,
+"h": 1200,
+"pink": 0.0061,
+"light": 0.593
+},
+{
+"id": "the-softer-side-of-heavy-the-barbers-chair",
+"room": "the-softer-side-of-heavy",
+"title": "The Barber's Chair",
+"w": 960,
+"h": 1200,
+"pink": 0.0006,
+"light": 0.266
+},
+{
+"id": "the-softer-side-of-heavy-weightlifting-chalk",
+"room": "the-softer-side-of-heavy",
+"title": "Weightlifting Chalk",
+"w": 960,
+"h": 1200,
+"pink": 0.0167,
+"light": 0.302
+},
+{
+"id": "the-softer-side-of-heavy-the-toolbox-drawer",
+"room": "the-softer-side-of-heavy",
+"title": "The Toolbox Drawer",
+"w": 960,
+"h": 1200,
+"pink": 0.04,
+"light": 0.288
+},
+{
+"id": "the-softer-side-of-heavy-hockey-skates",
+"room": "the-softer-side-of-heavy",
+"title": "Hockey Skates",
+"w": 960,
+"h": 1200,
+"pink": 0.0044,
+"light": 0.386
+},
+{
+"id": "the-softer-side-of-heavy-the-concrete-mixer",
+"room": "the-softer-side-of-heavy",
+"title": "The Concrete Mixer",
+"w": 960,
+"h": 1200,
+"pink": 0.0004,
+"light": 0.317
+},
+{
+"id": "the-softer-side-of-heavy-the-chess-club",
+"room": "the-softer-side-of-heavy",
+"title": "The Chess Club",
+"w": 960,
+"h": 1200,
+"pink": 0.0018,
+"light": 0.32
+},
+{
+"id": "the-softer-side-of-heavy-the-motorcycle-helmet",
+"room": "the-softer-side-of-heavy",
+"title": "The Motorcycle Helmet",
+"w": 960,
+"h": 1200,
+"pink": 0.0214,
+"light": 0.24
+},
+{
+"id": "the-softer-side-of-heavy-the-lumberjacks-lunchbox",
+"room": "the-softer-side-of-heavy",
+"title": "The Lumberjack's Lunchbox",
+"w": 960,
+"h": 1200,
+"pink": 0.0017,
+"light": 0.28
+},
+{
+"id": "the-softer-side-of-heavy-the-sauna",
+"room": "the-softer-side-of-heavy",
+"title": "The Sauna",
+"w": 960,
+"h": 1200,
+"pink": 0.0247,
+"light": 0.408
+},
+{
+"id": "the-softer-side-of-heavy-ice-fishing",
+"room": "the-softer-side-of-heavy",
+"title": "Ice Fishing",
+"w": 960,
+"h": 1200,
+"pink": 0.0076,
+"light": 0.323
+},
+{
+"id": "the-maintenance-crew-second-coat",
+"room": "the-maintenance-crew",
+"title": "Second Coat",
+"w": 960,
+"h": 1200,
+"pink": 0.0022,
+"light": 0.348
+},
+{
+"id": "the-maintenance-crew-the-lint-expedition",
+"room": "the-maintenance-crew",
+"title": "The Lint Expedition",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.245
+},
+{
+"id": "the-maintenance-crew-the-pom-pom",
+"room": "the-maintenance-crew",
+"title": "The Pom-Pom",
+"w": 960,
+"h": 1200,
+"pink": 0.0022,
+"light": 0.376
+},
+{
+"id": "the-maintenance-crew-lunch-on-the-forearm",
+"room": "the-maintenance-crew",
+"title": "Lunch on the Forearm",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.392
+},
+{
+"id": "the-maintenance-crew-the-earplug",
+"room": "the-maintenance-crew",
+"title": "The Earplug",
+"w": 960,
+"h": 1200,
+"pink": 0.0072,
+"light": 0.495
+},
+{
+"id": "the-maintenance-crew-the-button",
+"room": "the-maintenance-crew",
+"title": "The Button",
+"w": 960,
+"h": 1200,
+"pink": 0.0019,
+"light": 0.468
+},
+{
+"id": "the-maintenance-crew-the-chin-rest",
+"room": "the-maintenance-crew",
+"title": "The Chin Rest",
+"w": 960,
+"h": 1200,
+"pink": 0.0022,
+"light": 0.419
+},
+{
+"id": "the-maintenance-crew-the-lawn",
+"room": "the-maintenance-crew",
+"title": "The Lawn",
+"w": 960,
+"h": 1200,
+"pink": 0.0009,
+"light": 0.463
+},
+{
+"id": "the-maintenance-crew-the-roller",
+"room": "the-maintenance-crew",
+"title": "The Roller",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.473
+},
+{
+"id": "the-maintenance-crew-the-brow-dusting",
+"room": "the-maintenance-crew",
+"title": "The Brow Dusting",
+"w": 960,
+"h": 1200,
+"pink": 0.0015,
+"light": 0.372
+},
+{
+"id": "the-maintenance-crew-the-beard-bridge",
+"room": "the-maintenance-crew",
+"title": "The Beard Bridge",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.553
+},
+{
+"id": "the-maintenance-crew-the-balcony",
+"room": "the-maintenance-crew",
+"title": "The Balcony",
+"w": 960,
+"h": 1200,
+"pink": 0.0222,
+"light": 0.528
+},
+{
+"id": "the-great-outdoors-the-waterfall",
+"room": "the-great-outdoors",
+"title": "The Waterfall",
+"w": 960,
+"h": 1200,
+"pink": 0.003,
+"light": 0.662
+},
+{
+"id": "the-great-outdoors-mending-the-glacier",
+"room": "the-great-outdoors",
+"title": "Mending the glacier",
+"w": 960,
+"h": 1200,
+"pink": 0.0034,
+"light": 0.649
+},
+{
+"id": "the-great-outdoors-forest-pillow",
+"room": "the-great-outdoors",
+"title": "Forest pillow",
+"w": 960,
+"h": 1200,
+"pink": 0.0014,
+"light": 0.605
+},
+{
+"id": "the-great-outdoors-mountain-hammock",
+"room": "the-great-outdoors",
+"title": "Mountain hammock",
+"w": 960,
+"h": 1200,
+"pink": 0.0084,
+"light": 0.629
+},
+{
+"id": "bearoque-abduction",
+"room": "bearoque",
+"title": "Abduction",
+"w": 960,
+"h": 1200,
+"pink": 0.0305,
+"light": 0.389
+},
+{
+"id": "bearoque-anatomy-lesson",
+"room": "bearoque",
+"title": "Anatomy Lesson",
+"w": 960,
+"h": 1200,
+"pink": 0.0096,
+"light": 0.313
+},
+{
+"id": "bearoque-tailor",
+"room": "bearoque",
+"title": "Tailor",
+"w": 960,
+"h": 1200,
+"pink": 0.0155,
+"light": 0.318
+},
+{
+"id": "bearoque-coronation",
+"room": "bearoque",
+"title": "Coronation",
+"w": 960,
+"h": 1200,
+"pink": 0.0109,
+"light": 0.314
+},
+{
+"id": "bearoque-ecstasy",
+"room": "bearoque",
+"title": "Ecstasy",
+"w": 960,
+"h": 1200,
+"pink": 0.0144,
+"light": 0.321
+},
+{
+"id": "bearoque-ascension",
+"room": "bearoque",
+"title": "Ascension",
+"w": 960,
+"h": 1200,
+"pink": 0.0301,
+"light": 0.437
+},
+{
+"id": "bearoque-judgment",
+"room": "bearoque",
+"title": "Judgment",
+"w": 960,
+"h": 1200,
+"pink": 0.0155,
+"light": 0.268
+},
+{
+"id": "bearoque-penitent",
+"room": "bearoque",
+"title": "Penitent",
+"w": 960,
+"h": 1200,
+"pink": 0.0225,
+"light": 0.306
+},
+{
+"id": "bearoque-still-life",
+"room": "bearoque",
+"title": "Still Life",
+"w": 960,
+"h": 1200,
+"pink": 0.0061,
+"light": 0.273
+},
+{
+"id": "bearoque-fountain",
+"room": "bearoque",
+"title": "Fountain",
+"w": 960,
+"h": 1200,
+"pink": 0.0131,
+"light": 0.354
+},
+{
+"id": "seven-deadly-sins-pride-with-crown-and-mirror",
+"room": "seven-deadly-sins",
+"title": "Pride with crown and mirror",
+"w": 960,
+"h": 1200,
+"pink": 0.0374,
+"light": 0.442
+},
+{
+"id": "seven-deadly-sins-greed-with-pearls",
+"room": "seven-deadly-sins",
+"title": "Greed with pearls",
+"w": 960,
+"h": 1200,
+"pink": 0.0225,
+"light": 0.417
+},
+{
+"id": "seven-deadly-sins-lust-kissing-glove",
+"room": "seven-deadly-sins",
+"title": "Lust kissing glove",
+"w": 960,
+"h": 1200,
+"pink": 0.0163,
+"light": 0.453
+},
+{
+"id": "seven-deadly-sins-envy-of-rose",
+"room": "seven-deadly-sins",
+"title": "Envy of rose",
+"w": 960,
+"h": 1200,
+"pink": 0.0158,
+"light": 0.476
+},
+{
+"id": "seven-deadly-sins-gluttony-with-cake",
+"room": "seven-deadly-sins",
+"title": "Gluttony with cake",
+"w": 960,
+"h": 1200,
+"pink": 0.0399,
+"light": 0.456
+},
+{
+"id": "seven-deadly-sins-wrath-breaking-teacup",
+"room": "seven-deadly-sins",
+"title": "Wrath breaking teacup",
+"w": 960,
+"h": 1200,
+"pink": 0.0462,
+"light": 0.45
+},
+{
+"id": "seven-deadly-sins-sloth-asleep-with-dog",
+"room": "seven-deadly-sins",
+"title": "Sloth asleep with dog",
+"w": 960,
+"h": 1200,
+"pink": 0.095,
+"light": 0.505
+},
+{
+"id": "museum-of-masculinity-butterfly",
+"room": "museum-of-masculinity",
+"title": "Butterfly",
+"w": 960,
+"h": 1200,
+"pink": 0.0012,
+"light": 0.431
+},
+{
+"id": "museum-of-masculinity-emperor",
+"room": "museum-of-masculinity",
+"title": "Emperor",
+"w": 960,
+"h": 1200,
+"pink": 0.0003,
+"light": 0.462
+},
+{
+"id": "museum-of-masculinity-glass-beard",
+"room": "museum-of-masculinity",
+"title": "Glass Beard",
+"w": 960,
+"h": 1200,
+"pink": 0.0033,
+"light": 0.416
+},
+{
+"id": "museum-of-masculinity-rose-quartz",
+"room": "museum-of-masculinity",
+"title": "Rose Quartz",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.324
+},
+{
+"id": "men-of-the-cloth-bishop-with-floral-mitre",
+"room": "men-of-the-cloth",
+"title": "Bishop with floral mitre",
+"w": 900,
+"h": 1200,
+"pink": 0.0095,
+"light": 0.203
+},
+{
+"id": "men-of-the-cloth-monk-stitching-a-butterfly",
+"room": "men-of-the-cloth",
+"title": "Monk stitching a butterfly",
+"w": 960,
+"h": 1200,
+"pink": 0.005,
+"light": 0.273
+},
+{
+"id": "men-of-the-cloth-cardinal-on-stairs",
+"room": "men-of-the-cloth",
+"title": "Cardinal on stairs",
+"w": 960,
+"h": 1200,
+"pink": 0.1018,
+"light": 0.497
+},
+{
+"id": "the-wrong-century-roman-headphones",
+"room": "the-wrong-century",
+"title": "Roman headphones",
+"w": 960,
+"h": 1200,
+"pink": 0.0366,
+"light": 0.717
+},
+{
+"id": "the-wrong-century-knight-in-clogs",
+"room": "the-wrong-century",
+"title": "Knight in clogs",
+"w": 960,
+"h": 1200,
+"pink": 0.0513,
+"light": 0.721
+},
+{
+"id": "the-wrong-century-versailles-fan",
+"room": "the-wrong-century",
+"title": "Versailles fan",
+"w": 960,
+"h": 1200,
+"pink": 0.0117,
+"light": 0.684
+},
+{
+"id": "the-wrong-century-explorer-on-scooter",
+"room": "the-wrong-century",
+"title": "Explorer on scooter",
+"w": 960,
+"h": 1200,
+"pink": 0.0068,
+"light": 0.675
+},
+{
+"id": "rose-silk-bearded-man-in-a-pink-silk-hammam",
+"room": "rose-silk",
+"title": "Bearded man in a pink silk hammam",
+"w": 960,
+"h": 1200,
+"pink": 0.0546,
+"light": 0.535
+},
+{
+"id": "rose-silk-charcoal-bacchus-in-rose-silk",
+"room": "rose-silk",
+"title": "Charcoal Bacchus in rose silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0442,
+"light": 0.461
+},
+{
+"id": "rose-silk-charcoal-bear-in-a-vintage-bath",
+"room": "rose-silk",
+"title": "Charcoal Bear in a Vintage Bath",
+"w": 960,
+"h": 1200,
+"pink": 0.035,
+"light": 0.557
+},
+{
+"id": "rose-silk-charcoal-beard-grooming-with-pink-silk",
+"room": "rose-silk",
+"title": "Charcoal beard grooming with pink silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0309,
+"light": 0.461
+},
+{
+"id": "rose-silk-charcoal-fisherman-in-pink-silk",
+"room": "rose-silk",
+"title": "Charcoal Fisherman in Pink Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0227,
+"light": 0.591
+},
+{
+"id": "rose-silk-charcoal-gentleman-in-pink-silk",
+"room": "rose-silk",
+"title": "Charcoal Gentleman in Pink Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0701,
+"light": 0.536
+},
+{
+"id": "rose-silk-charcoal-portrait-in-blush-silk",
+"room": "rose-silk",
+"title": "Charcoal Portrait in Blush Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.038,
+"light": 0.364
+},
+{
+"id": "rose-silk-charcoal-portrait-in-rose-silk",
+"room": "rose-silk",
+"title": "Charcoal Portrait in Rose Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0595,
+"light": 0.496
+},
+{
+"id": "rose-silk-charcoal-portrait-in-rose-silk-2",
+"room": "rose-silk",
+"title": "Charcoal Portrait in Rose Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0709,
+"light": 0.446
+},
+{
+"id": "rose-silk-charcoal-portrait-on-pink-silk",
+"room": "rose-silk",
+"title": "Charcoal portrait on pink silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0375,
+"light": 0.446
+},
+{
+"id": "rose-silk-charcoal-portrait-with-blush-silk",
+"room": "rose-silk",
+"title": "Charcoal Portrait with Blush Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0311,
+"light": 0.536
+},
+{
+"id": "rose-silk-peaceful-rose-silk-slumber",
+"room": "rose-silk",
+"title": "Peaceful Rose Silk Slumber",
+"w": 960,
+"h": 1200,
+"pink": 0.0536,
+"light": 0.624
+},
+{
+"id": "rose-silk-pensive-bear-with-rose-silk-wings",
+"room": "rose-silk",
+"title": "Pensive Bear with Rose Silk Wings",
+"w": 960,
+"h": 1200,
+"pink": 0.075,
+"light": 0.466
+},
+{
+"id": "rose-silk-pink-silk-and-antique-mirror",
+"room": "rose-silk",
+"title": "Pink Silk and Antique Mirror",
+"w": 960,
+"h": 1200,
+"pink": 0.0327,
+"light": 0.433
+},
+{
+"id": "rose-silk-pink-silk-silver-light",
+"room": "rose-silk",
+"title": "Pink Silk, Silver Light",
+"w": 960,
+"h": 1200,
+"pink": 0.0536,
+"light": 0.483
+},
+{
+"id": "rose-silk-pink-silk-slippers-and-an-open-door",
+"room": "rose-silk",
+"title": "Pink silk, slippers, and an open door",
+"w": 960,
+"h": 1200,
+"pink": 0.0239,
+"light": 0.334
+},
+{
+"id": "rose-silk-poolside-charcoal-portrait-in-pink-silk",
+"room": "rose-silk",
+"title": "Poolside Charcoal Portrait in Pink Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0509,
+"light": 0.547
+},
+{
+"id": "rose-silk-quiet-sleep-beneath-pink-silk",
+"room": "rose-silk",
+"title": "Quiet sleep beneath pink silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0375,
+"light": 0.413
+},
+{
+"id": "rose-silk-retired-wrestler-in-rose-silk",
+"room": "rose-silk",
+"title": "Retired Wrestler in Rose Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0295,
+"light": 0.445
+},
+{
+"id": "rose-silk-rose-silk-and-charcoal-portrait",
+"room": "rose-silk",
+"title": "Rose Silk and Charcoal Portrait",
+"w": 960,
+"h": 1200,
+"pink": 0.0296,
+"light": 0.476
+},
+{
+"id": "rose-silk-rose-silk-at-the-stone-basin",
+"room": "rose-silk",
+"title": "Rose silk at the stone basin",
+"w": 960,
+"h": 1200,
+"pink": 0.0396,
+"light": 0.475
+},
+{
+"id": "rose-silk-rose-silk-beneath-marble-columns",
+"room": "rose-silk",
+"title": "Rose Silk Beneath Marble Columns",
+"w": 960,
+"h": 1200,
+"pink": 0.0184,
+"light": 0.494
+},
+{
+"id": "rose-silk-rose-silk-embrace-in-charcoal",
+"room": "rose-silk",
+"title": "Rose Silk Embrace in Charcoal",
+"w": 960,
+"h": 1200,
+"pink": 0.0218,
+"light": 0.44
+},
+{
+"id": "rose-silk-rose-silk-in-silver-spray",
+"room": "rose-silk",
+"title": "Rose Silk in Silver Spray",
+"w": 960,
+"h": 1200,
+"pink": 0.0366,
+"light": 0.476
+},
+{
+"id": "rose-silk-rose-silk-silver-light-lasting-love",
+"room": "rose-silk",
+"title": "Rose Silk, Silver Light, Lasting Love",
+"w": 960,
+"h": 1200,
+"pink": 0.0576,
+"light": 0.534
+},
+{
+"id": "rose-silk-rose-silk-roman-emperor-in-charcoal",
+"room": "rose-silk",
+"title": "Rose-Silk Roman Emperor in Charcoal",
+"w": 960,
+"h": 1200,
+"pink": 0.0683,
+"light": 0.539
+},
+{
+"id": "rose-silk-silver-beard-rose-silk-rainy-window",
+"room": "rose-silk",
+"title": "Silver beard, rose silk, rainy window",
+"w": 960,
+"h": 1200,
+"pink": 0.0525,
+"light": 0.458
+},
+{
+"id": "rose-silk-silver-fox-in-trailing-pink-silk",
+"room": "rose-silk",
+"title": "Silver Fox in Trailing Pink Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0508,
+"light": 0.447
+},
+{
+"id": "rose-silk-silver-haired-bear-in-rose-silk",
+"room": "rose-silk",
+"title": "Silver-haired bear in rose silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0661,
+"light": 0.513
+},
+{
+"id": "rose-silk-sleeping-bearded-figure-in-rose-silk",
+"room": "rose-silk",
+"title": "Sleeping bearded figure in rose silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0559,
+"light": 0.588
+},
+{
+"id": "rose-silk-sleeping-bearded-man-in-rose-silk",
+"room": "rose-silk",
+"title": "Sleeping Bearded Man in Rose Silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0434,
+"light": 0.462
+},
+{
+"id": "rose-silk-sunlit-charcoal-study-with-pink-silk",
+"room": "rose-silk",
+"title": "Sunlit charcoal study with pink silk",
+"w": 960,
+"h": 1200,
+"pink": 0.1094,
+"light": 0.547
+},
+{
+"id": "rose-silk-whispers-laughter-and-pink-silk",
+"room": "rose-silk",
+"title": "Whispers, laughter, and pink silk",
+"w": 960,
+"h": 1200,
+"pink": 0.0523,
+"light": 0.51
+},
+{
+"id": "silk-again-the-suspender",
+"room": "silk-again",
+"title": "The Suspender",
+"w": 960,
+"h": 1200,
+"pink": 0.0061,
+"light": 0.374
+},
+{
+"id": "silk-again-the-stocking",
+"room": "silk-again",
+"title": "The Stocking",
+"w": 960,
+"h": 1200,
+"pink": 0.0017,
+"light": 0.426
+},
+{
+"id": "silk-again-the-garter",
+"room": "silk-again",
+"title": "The Garter",
+"w": 960,
+"h": 1200,
+"pink": 0.003,
+"light": 0.32
+},
+{
+"id": "silk-again-the-mechanic",
+"room": "silk-again",
+"title": "The Mechanic",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.374
+},
+{
+"id": "silk-again-the-butcher",
+"room": "silk-again",
+"title": "The Butcher",
+"w": 960,
+"h": 1200,
+"pink": 0.0325,
+"light": 0.462
+},
+{
+"id": "silk-again-the-long-haul",
+"room": "silk-again",
+"title": "The Long Haul",
+"w": 960,
+"h": 1200,
+"pink": 0.0053,
+"light": 0.392
+},
+{
+"id": "silk-again-the-fitting",
+"room": "silk-again",
+"title": "The Fitting",
+"w": 960,
+"h": 1200,
+"pink": 0.0231,
+"light": 0.458
+},
+{
+"id": "silk-again-the-shave",
+"room": "silk-again",
+"title": "The Shave",
+"w": 960,
+"h": 1200,
+"pink": 0.0003,
+"light": 0.4
+},
+{
+"id": "silk-again-the-dance-lesson",
+"room": "silk-again",
+"title": "The Dance Lesson",
+"w": 960,
+"h": 1200,
+"pink": 0.0249,
+"light": 0.325
+},
+{
+"id": "silk-again-the-adjustment",
+"room": "silk-again",
+"title": "The Adjustment",
+"w": 960,
+"h": 1200,
+"pink": 0.0007,
+"light": 0.421
+},
+{
+"id": "silk-again-the-passenger",
+"room": "silk-again",
+"title": "The Passenger",
+"w": 960,
+"h": 1200,
+"pink": 0.0333,
+"light": 0.472
+},
+{
+"id": "silk-again-the-eclair",
+"room": "silk-again",
+"title": "The Éclair",
+"w": 960,
+"h": 1200,
+"pink": 0.0006,
+"light": 0.364
+},
+{
+"id": "silk-again-the-popsicle",
+"room": "silk-again",
+"title": "The Popsicle",
+"w": 960,
+"h": 1200,
+"pink": 0.001,
+"light": 0.499
+},
+{
+"id": "silk-again-the-birthday-present",
+"room": "silk-again",
+"title": "The Birthday Present",
+"w": 960,
+"h": 1200,
+"pink": 0.0183,
+"light": 0.415
+},
+{
+"id": "silk-again-the-kiss",
+"room": "silk-again",
+"title": "The Kiss",
+"w": 960,
+"h": 1200,
+"pink": 0.0017,
+"light": 0.384
+},
+{
+"id": "silk-again-the-weight-of-him",
+"room": "silk-again",
+"title": "The Weight of Him",
+"w": 960,
+"h": 1200,
+"pink": 0.0265,
+"light": 0.352
+},
+{
+"id": "silk-again-the-worshipper",
+"room": "silk-again",
+"title": "The Worshipper",
+"w": 960,
+"h": 1200,
+"pink": 0.0345,
+"light": 0.488
+},
+{
+"id": "silk-again-the-evidence",
+"room": "silk-again",
+"title": "The Evidence",
+"w": 960,
+"h": 1200,
+"pink": 0.0004,
+"light": 0.405
+},
+{
+"id": "lace-light-the-shoulder",
+"room": "lace-light",
+"title": "The Shoulder",
+"w": 960,
+"h": 1200,
+"pink": 0.0288,
+"light": 0.454
+},
+{
+"id": "lace-light-the-throat",
+"room": "lace-light",
+"title": "The Throat",
+"w": 960,
+"h": 1200,
+"pink": 0.023,
+"light": 0.387
+},
+{
+"id": "lace-light-the-chest",
+"room": "lace-light",
+"title": "The Chest",
+"w": 960,
+"h": 1200,
+"pink": 0.0252,
+"light": 0.368
+},
+{
+"id": "lace-light-the-forearm",
+"room": "lace-light",
+"title": "The Forearm",
+"w": 960,
+"h": 1200,
+"pink": 0.0214,
+"light": 0.381
+},
+{
+"id": "lace-light-the-belly",
+"room": "lace-light",
+"title": "The Belly",
+"w": 960,
+"h": 1200,
+"pink": 0.0252,
+"light": 0.355
+},
+{
+"id": "lace-light-the-back",
+"room": "lace-light",
+"title": "The Back",
+"w": 960,
+"h": 1200,
+"pink": 0.0312,
+"light": 0.375
+},
+{
+"id": "lace-light-the-thigh",
+"room": "lace-light",
+"title": "The Thigh",
+"w": 960,
+"h": 1200,
+"pink": 0.0163,
+"light": 0.372
+},
+{
+"id": "lace-light-the-hands",
+"room": "lace-light",
+"title": "The Hands",
+"w": 960,
+"h": 1200,
+"pink": 0.0241,
+"light": 0.456
+},
+{
+"id": "lace-light-the-cheek",
+"room": "lace-light",
+"title": "The Cheek",
+"w": 960,
+"h": 1200,
+"pink": 0.0322,
+"light": 0.395
+},
+{
+"id": "lace-light-the-line-between",
+"room": "lace-light",
+"title": "The Line Between",
+"w": 960,
+"h": 1200,
+"pink": 0.0413,
+"light": 0.406
+},
+{
+"id": "occupational-therapy-conductor-with-ribbon",
+"room": "occupational-therapy",
+"title": "Conductor with ribbon",
+"w": 960,
+"h": 1200,
+"pink": 0.0216,
+"light": 0.5
+},
+{
+"id": "occupational-therapy-beekeeper-in-pink-veil",
+"room": "occupational-therapy",
+"title": "Beekeeper in pink veil",
+"w": 960,
+"h": 1200,
+"pink": 0.0437,
+"light": 0.627
+},
+{
+"id": "occupational-therapy-pearl-diver",
+"room": "occupational-therapy",
+"title": "Pearl diver",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.579
+},
+{
+"id": "occupational-therapy-perfumer",
+"room": "occupational-therapy",
+"title": "Perfumer",
+"w": 960,
+"h": 1200,
+"pink": 0.0312,
+"light": 0.595
+},
+{
+"id": "occupational-therapy-sword-swallower",
+"room": "occupational-therapy",
+"title": "Sword swallower",
+"w": 960,
+"h": 1200,
+"pink": 0.0412,
+"light": 0.631
+},
+{
+"id": "department-of-corrections-cake",
+"room": "department-of-corrections",
+"title": "Cake",
+"w": 960,
+"h": 1050,
+"pink": 0.0174,
+"light": 0.7
+},
+{
+"id": "department-of-corrections-flowers",
+"room": "department-of-corrections",
+"title": "Flowers",
+"w": 960,
+"h": 1050,
+"pink": 0.0115,
+"light": 0.683
+},
+{
+"id": "department-of-corrections-knitting",
+"room": "department-of-corrections",
+"title": "Knitting",
+"w": 960,
+"h": 1050,
+"pink": 0.0425,
+"light": 0.736
+},
+{
+"id": "boots-and-ballet-balance-carved",
+"room": "boots-and-ballet",
+"title": "Balance, Carved",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.422
+},
+{
+"id": "boots-and-ballet-balance-inked",
+"room": "boots-and-ballet",
+"title": "Balance, Inked",
+"w": 900,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.543
+},
+{
+"id": "boots-and-ballet-balance-brick-and-rust",
+"room": "boots-and-ballet",
+"title": "Balance, Brick and Rust",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.489
+},
+{
+"id": "boots-and-ballet-balance-leaded",
+"room": "boots-and-ballet",
+"title": "Balance, Leaded",
+"w": 900,
+"h": 1200,
+"pink": 0.0091,
+"light": 0.358
+},
+{
+"id": "boots-and-ballet-balance-gilded",
+"room": "boots-and-ballet",
+"title": "Balance, Gilded",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.416
+},
+{
+"id": "boots-and-ballet-balance-red-chalk",
+"room": "boots-and-ballet",
+"title": "Balance, Red Chalk",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.742
+},
+{
+"id": "boots-and-ballet-balance-last-light",
+"room": "boots-and-ballet",
+"title": "Balance, Last Light",
+"w": 900,
+"h": 1200,
+"pink": 0.0005,
+"light": 0.44
+},
+{
+"id": "boots-and-ballet-balance-stenciled",
+"room": "boots-and-ballet",
+"title": "Balance, Stenciled",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.487
+},
+{
+"id": "boots-and-ballet-balance-overprinted",
+"room": "boots-and-ballet",
+"title": "Balance, Overprinted",
+"w": 900,
+"h": 1200,
+"pink": 0.0628,
+"light": 0.556
+},
+{
+"id": "boots-and-ballet-balance-tintype",
+"room": "boots-and-ballet",
+"title": "Balance, Tintype",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.524
+},
+{
+"id": "boots-and-ballet-balance-neon",
+"room": "boots-and-ballet",
+"title": "Balance, Neon",
+"w": 900,
+"h": 1200,
+"pink": 0.0807,
+"light": 0.382
+},
+{
+"id": "boots-and-ballet-balance-oil",
+"room": "boots-and-ballet",
+"title": "Balance, Oil",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.421
+},
+{
+"id": "boots-and-ballet-balance-fresco",
+"room": "boots-and-ballet",
+"title": "Balance, Fresco",
+"w": 900,
+"h": 1200,
+"pink": 0.0042,
+"light": 0.506
+},
+{
+"id": "the-anatomy-of-desire-the-circulation",
+"room": "the-anatomy-of-desire",
+"title": "The Circulation",
+"w": 960,
+"h": 1200,
+"pink": 0.005,
+"light": 0.822
+},
+{
+"id": "the-anatomy-of-desire-the-heart",
+"room": "the-anatomy-of-desire",
+"title": "The Heart",
+"w": 960,
+"h": 1200,
+"pink": 0.0053,
+"light": 0.762
+},
+{
+"id": "the-anatomy-of-desire-the-brain",
+"room": "the-anatomy-of-desire",
+"title": "The Brain",
+"w": 960,
+"h": 1200,
+"pink": 0.0244,
+"light": 0.731
+},
+{
+"id": "the-anatomy-of-desire-the-hand",
+"room": "the-anatomy-of-desire",
+"title": "The Hand",
+"w": 960,
+"h": 1200,
+"pink": 0.0167,
+"light": 0.735
+},
+{
+"id": "the-anatomy-of-desire-the-lungs",
+"room": "the-anatomy-of-desire",
+"title": "The Lungs",
+"w": 960,
+"h": 1200,
+"pink": 0.0254,
+"light": 0.713
+},
+{
+"id": "the-anatomy-of-desire-the-voice",
+"room": "the-anatomy-of-desire",
+"title": "The Voice",
+"w": 960,
+"h": 1200,
+"pink": 0.0006,
+"light": 0.619
+},
+{
+"id": "the-anatomy-of-desire-the-ear",
+"room": "the-anatomy-of-desire",
+"title": "The Ear",
+"w": 960,
+"h": 1200,
+"pink": 0.0163,
+"light": 0.726
+},
+{
+"id": "the-anatomy-of-desire-the-shoulder",
+"room": "the-anatomy-of-desire",
+"title": "The Shoulder",
+"w": 960,
+"h": 1200,
+"pink": 0.0121,
+"light": 0.722
+},
+{
+"id": "the-anatomy-of-desire-the-stomach",
+"room": "the-anatomy-of-desire",
+"title": "The Stomach",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.686
+},
+{
+"id": "the-anatomy-of-desire-the-spine",
+"room": "the-anatomy-of-desire",
+"title": "The Spine",
+"w": 960,
+"h": 1200,
+"pink": 0.0173,
+"light": 0.778
+},
+{
+"id": "the-male-gaze-armor",
+"room": "the-male-gaze",
+"title": "Armor",
+"w": 900,
+"h": 1200,
+"pink": 0.0138,
+"light": 0.547
+},
+{
+"id": "the-male-gaze-motorcycle-mirror",
+"room": "the-male-gaze",
+"title": "Motorcycle Mirror",
+"w": 800,
+"h": 1200,
+"pink": 0.002,
+"light": 0.657
+},
+{
+"id": "the-male-gaze-puddle",
+"room": "the-male-gaze",
+"title": "Puddle",
+"w": 960,
+"h": 1200,
+"pink": 0.0424,
+"light": 0.484
+},
+{
+"id": "the-male-gaze-spoon",
+"room": "the-male-gaze",
+"title": "Spoon",
+"w": 900,
+"h": 1200,
+"pink": 0.0316,
+"light": 0.809
+},
+{
+"id": "studies-bathing-beneath-the-pink-tulle-wave",
+"room": "studies",
+"title": "Bathing beneath the pink tulle wave",
+"w": 960,
+"h": 1200,
+"pink": 0.2347,
+"light": 0.725
+},
+{
+"id": "studies-bearded-saint-with-pink-curlers",
+"room": "studies",
+"title": "Bearded Saint with Pink Curlers",
+"w": 960,
+"h": 1200,
+"pink": 0.0347,
+"light": 0.514
+},
+{
+"id": "studies-fractured-bearded-man-with-pink-fan",
+"room": "studies",
+"title": "Fractured bearded man with pink fan",
+"w": 960,
+"h": 1200,
+"pink": 0.0537,
+"light": 0.517
+},
+{
+"id": "studies-rose-pink-lace-impressions-in-grayscale",
+"room": "studies",
+"title": "Rose pink lace impressions in grayscale",
+"w": 960,
+"h": 1200,
+"pink": 0.0009,
+"light": 0.358
+},
+{
+"id": "studies-tea-at-the-garage",
+"room": "studies",
+"title": "Tea at the Garage",
+"w": 900,
+"h": 1200,
+"pink": 0.0728,
+"light": 0.304
+},
+{
+"id": "studies-the-bear-actually",
+"room": "studies",
+"title": "The Bear, Actually",
+"w": 864,
+"h": 1152,
+"pink": 0.0013,
+"light": 0.48
+},
+{
+"id": "studies-vanitas-with-lemon-and-wrench",
+"room": "studies",
+"title": "Vanitas with Lemon and Wrench",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.198
+},
+{
+"id": "studies-anvil-and-powder-puff",
+"room": "studies",
+"title": "Anvil and Powder Puff",
+"w": 900,
+"h": 1200,
+"pink": 0.004,
+"light": 0.201
+},
+{
+"id": "studies-curtain-call-in-pink",
+"room": "studies",
+"title": "Curtain Call in Pink",
+"w": 900,
+"h": 1200,
+"pink": 0.0081,
+"light": 0.572
+},
+{
+"id": "studies-our-lady-of-the-powder-puff",
+"room": "studies",
+"title": "Our Lady of the Powder Puff",
+"w": 900,
+"h": 1200,
+"pink": 0.011,
+"light": 0.33
+},
+{
+"id": "studies-pipe-wrench-pearl-bracelet",
+"room": "studies",
+"title": "Pipe Wrench Pearl Bracelet",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.213
+},
+{
+"id": "studies-oilskin-over-tulle",
+"room": "studies",
+"title": "Oilskin over Tulle",
+"w": 900,
+"h": 1200,
+"pink": 0.0096,
+"light": 0.389
+},
+{
+"id": "studies-mooring-line-in-satin",
+"room": "studies",
+"title": "Mooring Line in Satin",
+"w": 900,
+"h": 1200,
+"pink": 0.0043,
+"light": 0.3
+},
+{
+"id": "studies-curbside-embroidery",
+"room": "studies",
+"title": "Curbside Embroidery",
+"w": 900,
+"h": 1200,
+"pink": 0.0024,
+"light": 0.54
+},
+{
+"id": "studies-lace-permanent",
+"room": "studies",
+"title": "Lace Permanent",
+"w": 900,
+"h": 1200,
+"pink": 0.0,
+"light": 0.692
+},
+{
+"id": "studies-delft-grapple",
+"room": "studies",
+"title": "Delft Grapple",
+"w": 864,
+"h": 1152,
+"pink": 0.0,
+"light": 0.341
+},
+{
+"id": "after-hours-the-towel",
+"room": "after-hours",
+"title": "The Towel",
+"w": 960,
+"h": 1200,
+"pink": 0.0165,
+"light": 0.356
+},
+{
+"id": "after-hours-the-hiker",
+"room": "after-hours",
+"title": "The Hiker",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.337
+},
+{
+"id": "after-hours-the-spotter",
+"room": "after-hours",
+"title": "The Spotter",
+"w": 960,
+"h": 1200,
+"pink": 0.0015,
+"light": 0.323
+},
+{
+"id": "after-hours-the-suspender",
+"room": "after-hours",
+"title": "The Suspender",
+"w": 960,
+"h": 1200,
+"pink": 0.0014,
+"light": 0.246
+},
+{
+"id": "after-hours-the-pocket",
+"room": "after-hours",
+"title": "The Pocket",
+"w": 960,
+"h": 1200,
+"pink": 0.0026,
+"light": 0.342
+},
+{
+"id": "after-hours-the-apron",
+"room": "after-hours",
+"title": "The Apron",
+"w": 960,
+"h": 1200,
+"pink": 0.006,
+"light": 0.4
+},
+{
+"id": "after-hours-the-zipper",
+"room": "after-hours",
+"title": "The Zipper",
+"w": 960,
+"h": 1200,
+"pink": 0.0189,
+"light": 0.308
+},
+{
+"id": "after-hours-the-bite",
+"room": "after-hours",
+"title": "The Bite",
+"w": 960,
+"h": 1200,
+"pink": 0.0007,
+"light": 0.398
+},
+{
+"id": "after-hours-the-steam",
+"room": "after-hours",
+"title": "The Steam",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.399
+},
+{
+"id": "after-hours-the-morning-after",
+"room": "after-hours",
+"title": "The Morning After",
+"w": 960,
+"h": 1200,
+"pink": 0.0049,
+"light": 0.413
+},
+{
+"id": "after-hours-the-locker",
+"room": "after-hours",
+"title": "The Locker",
+"w": 960,
+"h": 1200,
+"pink": 0.0075,
+"light": 0.347
+},
+{
+"id": "after-hours-the-catch",
+"room": "after-hours",
+"title": "The Catch",
+"w": 960,
+"h": 1200,
+"pink": 0.0007,
+"light": 0.354
+},
+{
+"id": "after-hours-the-birthday-suit",
+"room": "after-hours",
+"title": "The Birthday Suit",
+"w": 960,
+"h": 1200,
+"pink": 0.0236,
+"light": 0.308
+},
+{
+"id": "after-hours-the-elevator",
+"room": "after-hours",
+"title": "The Elevator",
+"w": 960,
+"h": 1200,
+"pink": 0.01,
+"light": 0.305
+},
+{
+"id": "after-hours-the-invitation",
+"room": "after-hours",
+"title": "The Invitation",
+"w": 960,
+"h": 1200,
+"pink": 0.0003,
+"light": 0.276
+},
+{
+"id": "after-hours-the-waistband",
+"room": "after-hours",
+"title": "The Waistband",
+"w": 960,
+"h": 1200,
+"pink": 0.0074,
+"light": 0.384
+},
+{
+"id": "after-hours-the-rear-window",
+"room": "after-hours",
+"title": "The Rear Window",
+"w": 960,
+"h": 1200,
+"pink": 0.025,
+"light": 0.397
+},
+{
+"id": "after-hours-the-morning-stretch",
+"room": "after-hours",
+"title": "The Morning Stretch",
+"w": 960,
+"h": 1200,
+"pink": 0.0404,
+"light": 0.444
+},
+{
+"id": "after-hours-the-mirror-selfie",
+"room": "after-hours",
+"title": "The Mirror Selfie",
+"w": 960,
+"h": 1200,
+"pink": 0.0149,
+"light": 0.441
+},
+{
+"id": "after-hours-the-leather-armchair",
+"room": "after-hours",
+"title": "The Leather Armchair",
+"w": 960,
+"h": 1200,
+"pink": 0.004,
+"light": 0.349
+},
+{
+"id": "after-hours-the-harness",
+"room": "after-hours",
+"title": "The Harness",
+"w": 960,
+"h": 1200,
+"pink": 0.0092,
+"light": 0.413
+},
+{
+"id": "after-hours-the-wet-shirt",
+"room": "after-hours",
+"title": "The Wet Shirt",
+"w": 960,
+"h": 1200,
+"pink": 0.0016,
+"light": 0.347
+},
+{
+"id": "after-hours-the-silhouette",
+"room": "after-hours",
+"title": "The Silhouette",
+"w": 960,
+"h": 1200,
+"pink": 0.0209,
+"light": 0.454
+},
+{
+"id": "after-hours-the-invitation-2",
+"room": "after-hours",
+"title": "The Invitation",
+"w": 960,
+"h": 1200,
+"pink": 0.0206,
+"light": 0.459
+},
+{
+"id": "pretty-big-men-the-chiropractor",
+"room": "pretty-big-men",
+"title": "The Chiropractor",
+"w": 960,
+"h": 1200,
+"pink": 0.0003,
+"light": 0.318
+},
+{
+"id": "pretty-big-men-the-lifeguard",
+"room": "pretty-big-men",
+"title": "The Lifeguard",
+"w": 960,
+"h": 1200,
+"pink": 0.0074,
+"light": 0.461
+},
+{
+"id": "pretty-big-men-the-optometrist",
+"room": "pretty-big-men",
+"title": "The Optometrist",
+"w": 960,
+"h": 1200,
+"pink": 0.0011,
+"light": 0.36
+},
+{
+"id": "pretty-big-men-the-gardener",
+"room": "pretty-big-men",
+"title": "The Gardener",
+"w": 960,
+"h": 1200,
+"pink": 0.0009,
+"light": 0.337
+},
+{
+"id": "pretty-big-men-the-driving-instructor",
+"room": "pretty-big-men",
+"title": "The Driving Instructor",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.368
+},
+{
+"id": "pretty-big-men-the-double-appointment",
+"room": "pretty-big-men",
+"title": "The Double Appointment",
+"w": 960,
+"h": 1200,
+"pink": 0.0975,
+"light": 0.525
+},
+{
+"id": "pretty-big-men-the-second-pillow",
+"room": "pretty-big-men",
+"title": "The Second Pillow",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.382
+},
+{
+"id": "pretty-big-men-the-breakfast",
+"room": "pretty-big-men",
+"title": "The Breakfast",
+"w": 960,
+"h": 1200,
+"pink": 0.0111,
+"light": 0.338
+},
+{
+"id": "pretty-big-men-the-toothbrush",
+"room": "pretty-big-men",
+"title": "The Toothbrush",
+"w": 960,
+"h": 1200,
+"pink": 0.0005,
+"light": 0.307
+},
+{
+"id": "pretty-big-men-the-missing-sock",
+"room": "pretty-big-men",
+"title": "The Missing Sock",
+"w": 960,
+"h": 1200,
+"pink": 0.0019,
+"light": 0.289
+},
+{
+"id": "pretty-big-men-the-balcony",
+"room": "pretty-big-men",
+"title": "The Balcony",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.267
+},
+{
+"id": "pretty-big-men-the-laundry",
+"room": "pretty-big-men",
+"title": "The Laundry",
+"w": 960,
+"h": 1200,
+"pink": 0.023,
+"light": 0.348
+},
+{
+"id": "pretty-big-men-the-carpenter",
+"room": "pretty-big-men",
+"title": "The Carpenter",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.376
+},
+{
+"id": "pretty-big-men-the-bakers-dozen",
+"room": "pretty-big-men",
+"title": "The Baker's Dozen",
+"w": 960,
+"h": 1200,
+"pink": 0.0023,
+"light": 0.299
+},
+{
+"id": "pretty-big-men-the-pool-boy",
+"room": "pretty-big-men",
+"title": "The Pool Boy",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.353
+},
+{
+"id": "pretty-big-men-the-bellhop",
+"room": "pretty-big-men",
+"title": "The Bellhop",
+"w": 960,
+"h": 1200,
+"pink": 0.0201,
+"light": 0.326
+},
+{
+"id": "pretty-big-men-the-matador",
+"room": "pretty-big-men",
+"title": "The Matador",
+"w": 960,
+"h": 1200,
+"pink": 0.0475,
+"light": 0.41
+},
+{
+"id": "pretty-big-men-the-sommelier",
+"room": "pretty-big-men",
+"title": "The Sommelier",
+"w": 960,
+"h": 1200,
+"pink": 0.0006,
+"light": 0.287
+},
+{
+"id": "pretty-big-men-the-emergency-exit",
+"room": "pretty-big-men",
+"title": "The Emergency Exit",
+"w": 960,
+"h": 1200,
+"pink": 0.0175,
+"light": 0.282
+},
+{
+"id": "pretty-big-men-the-wedding-night",
+"room": "pretty-big-men",
+"title": "The Wedding Night",
+"w": 960,
+"h": 1200,
+"pink": 0.0014,
+"light": 0.279
+},
+{
+"id": "pretty-big-men-the-impression",
+"room": "pretty-big-men",
+"title": "The Impression",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.301
+},
+{
+"id": "pretty-big-men-the-ink",
+"room": "pretty-big-men",
+"title": "The Ink",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.318
+},
+{
+"id": "pretty-big-men-the-breath",
+"room": "pretty-big-men",
+"title": "The Breath",
+"w": 960,
+"h": 1200,
+"pink": 0.0007,
+"light": 0.306
+},
+{
+"id": "pretty-big-men-the-witness",
+"room": "pretty-big-men",
+"title": "The Witness",
+"w": 960,
+"h": 1200,
+"pink": 0.0014,
+"light": 0.353
+},
+{
+"id": "pretty-big-men-the-last-dance",
+"room": "pretty-big-men",
+"title": "The Last Dance",
+"w": 960,
+"h": 1200,
+"pink": 0.0211,
+"light": 0.355
+},
+{
+"id": "pretty-big-men-the-empty-chair",
+"room": "pretty-big-men",
+"title": "The Empty Chair",
+"w": 960,
+"h": 1200,
+"pink": 0.0074,
+"light": 0.262
+},
+{
+"id": "in-flagrante-the-pointe-shoes",
+"room": "in-flagrante",
+"title": "The Pointe Shoes",
+"w": 960,
+"h": 1200,
+"pink": 0.0036,
+"light": 0.542
+},
+{
+"id": "in-flagrante-the-headboard",
+"room": "in-flagrante",
+"title": "The Headboard",
+"w": 960,
+"h": 1200,
+"pink": 0.0027,
+"light": 0.428
+},
+{
+"id": "in-flagrante-the-bedsheet",
+"room": "in-flagrante",
+"title": "The Bedsheet",
+"w": 960,
+"h": 1200,
+"pink": 0.0752,
+"light": 0.523
+},
+{
+"id": "in-flagrante-the-wallpaper",
+"room": "in-flagrante",
+"title": "The Wallpaper",
+"w": 960,
+"h": 1200,
+"pink": 0.0025,
+"light": 0.439
+},
+{
+"id": "in-flagrante-the-ankles",
+"room": "in-flagrante",
+"title": "The Ankles",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.459
+},
+{
+"id": "in-flagrante-the-neighbor",
+"room": "in-flagrante",
+"title": "The Neighbor",
+"w": 960,
+"h": 1200,
+"pink": 0.0,
+"light": 0.381
+},
+{
+"id": "in-flagrante-the-shower-glass",
+"room": "in-flagrante",
+"title": "The Shower Glass",
+"w": 960,
+"h": 1200,
+"pink": 0.0001,
+"light": 0.44
+},
+{
+"id": "in-flagrante-the-mirror",
+"room": "in-flagrante",
+"title": "The Mirror",
+"w": 960,
+"h": 1200,
+"pink": 0.0229,
+"light": 0.422
+},
+{
+"id": "in-flagrante-the-chandelier",
+"room": "in-flagrante",
+"title": "The Chandelier",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.388
+},
+{
+"id": "in-flagrante-the-apology",
+"room": "in-flagrante",
+"title": "The Apology",
+"w": 960,
+"h": 1200,
+"pink": 0.0002,
+"light": 0.446
+}
+]
+}
